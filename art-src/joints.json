@@ -1,0 +1,15 @@
+{
+  "neck": [1178, 628],
+  "near_shoulder": [837, 852],
+  "near_elbow": [642, 1115],
+  "near_hand": [676, 1351],
+  "far_shoulder": [1487, 830],
+  "far_elbow": [1649, 1080],
+  "far_hand": [1769, 1302],
+  "near_hip": [900, 1471],
+  "near_knee": [895, 1590],
+  "far_hip": [1435, 1422],
+  "far_knee": [1454, 1600],
+  "waist": [1143, 1193],
+  "cloak_top": [1134, 735]
+}

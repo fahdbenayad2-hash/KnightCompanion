@@ -1,0 +1,75 @@
+{
+ "frame": 320,
+ "sheets": {
+  "idle": {
+   "frames": 20,
+   "fps": 9,
+   "loop": true
+  },
+  "walk": {
+   "frames": 12,
+   "fps": 16,
+   "loop": true
+  },
+  "run": {
+   "frames": 10,
+   "fps": 20,
+   "loop": true
+  },
+  "jump": {
+   "frames": 14,
+   "fps": 20,
+   "loop": false
+  },
+  "sit_down": {
+   "frames": 7,
+   "fps": 16,
+   "loop": false
+  },
+  "sit": {
+   "frames": 14,
+   "fps": 7,
+   "loop": true
+  },
+  "sleep": {
+   "frames": 16,
+   "fps": 6,
+   "loop": true
+  },
+  "celebrate": {
+   "frames": 14,
+   "fps": 16,
+   "loop": true
+  },
+  "think": {
+   "frames": 12,
+   "fps": 8,
+   "loop": true
+  },
+  "confused": {
+   "frames": 12,
+   "fps": 9,
+   "loop": true
+  },
+  "carry": {
+   "frames": 12,
+   "fps": 14,
+   "loop": true
+  },
+  "push": {
+   "frames": 12,
+   "fps": 12,
+   "loop": true
+  },
+  "turn": {
+   "frames": 5,
+   "fps": 20,
+   "loop": false
+  },
+  "dangle": {
+   "frames": 10,
+   "fps": 12,
+   "loop": true
+  }
+ }
+}

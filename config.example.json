@@ -1,0 +1,27 @@
+{
+  "size": 100,
+  "animation_speed": 1.0,
+  "movement_frequency": 0.5,
+  "autonomous": true,
+  "sounds": false,
+  "opacity": 1.0,
+  "always_on_top": true,
+  "language": "en",
+  "personality": "noble",
+  "address": "",
+  "summon_spell": "arise, انهض يا فارس",
+  "dismiss_spell": "begone, ارجع يا فارس",
+  "spell_key": "Ctrl+Alt+K",
+  "provider": "offline",
+  "anthropic_model": "claude-opus-5-6",
+  "openai_model": "",
+  "openai_url": "https://api.openai.com/v1",
+  "position": null,
+  "allowed_folders": [],
+  "quick_actions": [
+    {
+      "name": "My website",
+      "target": "https://example.com"
+    }
+  ]
+}
