@@ -10,6 +10,9 @@ def make(settings, voice):
     if name == "openai":
         from .openai_compat import OpenAICompatible
         return OpenAICompatible(settings["openai_url"], settings["openai_model"], settings.api_key("openai"), voice)
+    from .needle import Needle, available
+    if available():             # the model files are not in the repository, see README
+        return Needle(voice)
     from .offline import Offline
     return Offline(voice)
 

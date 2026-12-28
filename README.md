@@ -56,7 +56,8 @@ Things to say: "Organize my desktop", "Find my latest PDF file", "Open Chrome", 
 
 Choose it in Settings.
 
-- **Built-in commands (default).** Works offline without a key. It knows the command types above, not free conversation.
+- **Built-in commands (default).** Works offline without a key. It knows the command types above, not free conversation. English commands are understood by a small model, [Needle 3](https://cactuscompute.com/needle) (Apache 2.0), trained on the knight's commands. It runs on this computer and sends nothing anywhere. Arabic commands use fixed patterns.
+  The model is not in this repository (65 MB). Without `knight.cact` and `libcactus.dll` in `knight/assets/needle`, English uses fixed patterns too.
 - **Claude (Anthropic).** Sign in with `ant auth login   # or set ANTHROPIC_API_KEY, ant CLI: https://platform.claude.com/docs/en/cli-sdks-libraries/cli/quickstart`, or enter a key in Settings. Usage is billed by Anthropic. The default model, Claude Opus 5.6, requires 30-day data retention. If a safety check declines a request, another Claude model may answer it (`fallbacks` in `knight/ai/claude.py`).
 - **OpenAI-compatible.** Any server with the chat-completions format and tool calls, such as OpenAI or a local Ollama (`http://localhost:11434/v1`, no key needed). Enter its address and a model name.
 
@@ -87,7 +88,7 @@ Qt draws real per-pixel transparency on Windows, handles several screens with di
 | `knight/app.py` | Connects everything, worker thread |
 | `knight/organizer.py` | Scan, plan, move, journal, undo, path rules |
 | `knight/tools.py` | Allowed actions and their checks |
-| `knight/ai/` | Offline parser, Claude, OpenAI-compatible |
+| `knight/ai/` | Offline parser, Needle for English, Claude, OpenAI-compatible |
 | `knight/chat.py`, `dialogs.py`, `settings_dialog.py`, `theme.py` | Windows |
 | `knight/personality.py` | All texts, English and Arabic |
 | `knight/settings.py`, `winutil.py` | Settings, encrypted keys, Windows calls |
